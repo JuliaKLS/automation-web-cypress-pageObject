@@ -1,0 +1,30 @@
+{
+  "name": "automation-web-cypress-pageobject",
+  "version": "1.0.0",
+  "description": "Automação de testes web com Cypress utilizando o padrão Page Object.",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuliaKLS/automation-web-cypress-pageObject.git"
+  },
+  "keywords": [
+    "cypress",
+    "automacao",
+    "pageobject",
+    "testes"
+  ],
+  "author": "Julia",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/JuliaKLS/automation-web-cypress-pageObject/issues"
+  },
+  "homepage": "https://github.com/JuliaKLS/automation-web-cypress-pageObject#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^9.8.0",
+    "cypress": "^14.4.0"
+  }
+}
