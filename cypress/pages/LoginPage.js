@@ -27,3 +27,8 @@ export default class LoginPage {
     return cy.get(this.invalidMessage);
   }
 }
+
+
+/* OBS: O ideal é que os seletores dos elementos sejam personalizados com o prefixo data-*,
+exemplo: data-cy, data-testid, data-test, data-qa, etc. Porém, nos sites open source, como o Orange, 
+não é comum termos esse personalização, por isso utilizei os selores acima, pois são os disponíveis*/
