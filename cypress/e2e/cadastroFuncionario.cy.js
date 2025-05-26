@@ -4,7 +4,7 @@ import CadastroFuncionarioPage from "../pages/cadastroFuncionarioPage";
 
 const cadastroPage = new CadastroFuncionarioPage();
 
-describe("Cadastro Funcionário - Web", () => {
+describe("Cadastrar Funcionario - Web", () => {
   beforeEach(() => {
     cadastroPage.login();  
   });
@@ -19,9 +19,9 @@ describe("Cadastro Funcionário - Web", () => {
 });
 
 describe("Cadastrar Funcionario - Responsivo no iphone", () => {
-  beforeEach(() => {
-    cadastroPage.login();  
+  beforeEach(() => {  
     cy.viewport('iphone-x');
+    cadastroPage.login();
   });
 
   it("Cadastrar Funcionario Com Sucesso no iphone-x", () => {
@@ -36,8 +36,9 @@ describe("Cadastrar Funcionario - Responsivo no iphone", () => {
 
 describe("Cadastrar Funcionario - Responsivo no iPad Mini", () => {
   beforeEach(() => {
-    cadastroPage.login();  
     cy.viewport('ipad-mini');
+    cadastroPage.login();  
+
   });
 
   it("Cadastrar Funcionario Com Sucesso no iPad Mini", () => {
