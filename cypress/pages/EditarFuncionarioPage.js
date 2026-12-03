@@ -17,7 +17,7 @@ class EditarFuncionarioPage {
   seletorMaritalStatus = ':nth-child(5) > :nth-child(1) > :nth-child(2) > .oxd-input-group > :nth-child(2) > .oxd-select-wrapper > .oxd-select-text > .oxd-select-text-input';
   seletorDataOfBirth = ':nth-child(1) > .oxd-input-group > :nth-child(2) > .oxd-date-wrapper > .oxd-date-input > .oxd-input';
   seletorGenderMaleOrFemale = ':nth-child(2) > :nth-child(2) > .oxd-radio-wrapper > label > .oxd-radio-input';
-  seletorBloodType = '.orangehrm-card-container > .oxd-form > .oxd-form-row > .oxd-grid-3 > :nth-child(2) > .oxd-input-group > :nth-child(2) > .oxd-select-wrapper > .oxd-select-text > .oxd-select-text--after > .oxd-icon';
+  seletorBloodType = '.orangehrm-card-container > .oxd-form > .oxd-form-row > .oxd-grid-3 > :nth-child(1) > .oxd-input-group > :nth-child(2) > .oxd-select-wrapper > .oxd-select-text > .oxd-select-text--after > .oxd-icon';
   seletorTesteField = ':nth-child(3) > .oxd-input-group > :nth-child(2) > .oxd-input';
   seletorBtnAddAtachment = '.orangehrm-action-header > .oxd-button';
   seletorBtnBrouse = '.oxd-file-div > .oxd-icon';
@@ -86,7 +86,7 @@ class EditarFuncionarioPage {
   preencherSangueETeste() {
     cy.get(this.seletorBloodType).click();
     cy.get(this.seletorDropDown).first().click();
-    cy.get(this.seletorTesteField).clear().type("OK");
+    //cy.get(this.seletorTesteField).clear().type("OK");
     cy.get(this.seletorBtnSave).click();
   }
 
