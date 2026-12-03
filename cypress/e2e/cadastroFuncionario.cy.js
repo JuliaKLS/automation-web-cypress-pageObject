@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-import CadastroFuncionarioPage from "../pages/cadastroFuncionarioPage";
+import CadastroFuncionarioPage from "../pages/CadastroFuncionarioPage";
 
 const cadastroPage = new CadastroFuncionarioPage();
 
