@@ -18,13 +18,13 @@ jobs:
       - name: Instalar Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
-      - name: Instalar dependências e executar testes Cypress
-        uses: cypress-io/github-action@v6
-        with:
-          browser: chrome
-          headless: true
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Executar testes Cypress
+        run: npx cypress run --browser chrome
 
       - name: Salvar screenshots e vídeos se algum teste falhar
         if: failure()
