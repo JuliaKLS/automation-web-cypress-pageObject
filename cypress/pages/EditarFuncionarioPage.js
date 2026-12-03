@@ -92,7 +92,7 @@ class EditarFuncionarioPage {
 
   anexarDocumento() {
     cy.get(this.seletorBtnAddAtachment).click();
-    cy.get(this.seletorBtnBrouse).selectFile(`cypress/fixtures/testeORANGEpdf.pdf`, { action: 'drag-drop', force: true });
+    cy.get(this.seletorBtnBrouse).selectFile(`cypress/fixtures/TesteORANGEpdf.pdf`, { action: 'drag-drop', force: true });
     cy.get(this.seletorComment).type("Teste");
     cy.get(this.seletorBtnSave).click();
   }
