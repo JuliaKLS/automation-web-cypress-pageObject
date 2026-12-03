@@ -3,7 +3,7 @@ name: Testes Cypress Agendados
 on:
   schedule:
     # Roda todos os dias às 08:00 da manhã no Brasil (11:00 UTC)
-    - cron: "52 20 * * *"
+    - cron: "0 11 * * *"
   # Botão para rodar manualmente pela aba Actions do GitHub
   workflow_dispatch:
 
