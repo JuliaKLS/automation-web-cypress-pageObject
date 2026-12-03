@@ -7,33 +7,27 @@ Este repositório contém testes automatizados end-to-end desenvolvidos com [Cyp
 ## 📁 Estrutura do Projeto
 
 ```
-cypress/
-├── e2e/                   
-│   ├── cadastroFuncionario.cy.js
-│   ├── criarUsuario.cy.js
-│   ├── editarFuncionario.cy.js
-│   ├── login.cy.js
-│   └── updateFotoAdmin.cy.js
-│
-├── fixtures/              
-│   ├── example.json
-│   ├── fotoPerfil.jpg
-│   ├── TesteORANGEdoc.docx
-│   └── TesteORANGEpdf.pdf
-│
-├── pages/                 
-│   ├── CadastroFuncionarioPage.js
-│   ├── CriarUsuarioPage.js
-│   ├── EditarFuncionarioPage.js
-│   ├── LoginPage.js
-│   └── UpdateFotoPerfilAdminPage.js
-│
-├── support/               
-│   ├── commands.js
-│   └── e2e.js
-│
-├── screenshots/           
-├── videos/                
+automation-web-cypress-pageObject/
+├── .github/
+│   └── workflows/
+│       └── cypress.yml               # Pipeline CI/CD (agendada e manual)
+├── cypress/
+│   ├── e2e/                          # Cenários de teste automatizados
+│   │   ├── cadastroFuncionario.cy.js
+│   │   ├── criarUsuario.cy.js
+│   │   ├── editarFuncionario.cy.js
+│   │   ├── login.cy.js
+│   │   └── updateFotoAdmin.cy.js
+│   ├── fixtures/                     # Arquivos e massas de apoio
+│   └── pages/                        # Classes Page Object (seletores e ações)
+│       ├── CadastroFuncionarioPage.js
+│       ├── CriarUsuarioPage.js
+│       ├── EditarFuncionarioPage.js
+│       ├── LoginPage.js
+│       └── UpdateFotoPerfilAdminPage.js
+├── cypress.config.js                 # Configurações globais do Cypress
+├── package.json                      # Dependências e scripts
+└── README.md               
 ```
 
 Outros arquivos importantes na raiz do projeto:
@@ -55,11 +49,27 @@ Outros arquivos importantes na raiz do projeto:
 
 ---
 
+---
+## ⚙️ Pipeline CI/CD (GitHub Actions)
+
+- O workflow configurado em .github/workflows/cypress.yml realiza:
+
+- Checkout do código e configuração do ambiente Node.js.
+- Instalação de dependências (npm ci ou npm install).
+- Execução da suíte Cypress de forma automatizada 
+
+- Agendamento e Disparo
+- Execução agendada (cron): Configurada para rodar automaticamente todos os dias às 08:00 (horário de Brasília — 0 11 * * * em UTC).
+
+- Execução manual (workflow_dispatch): Pode ser disparada a qualquer momento diretamente pela aba Actions no GitHub.
+---
+
 ## ⚙️ Pré-requisitos
 
 - [Node.js](https://nodejs.org/) instalado
 - Gerenciador de pacotes `npm`
 - Cypress (instalado via `npm install`)
+- Git
 
 ---
 
@@ -70,7 +80,7 @@ Outros arquivos importantes na raiz do projeto:
 git clone https://github.com/seu-usuario/automation-web-cypress.git
 
 # Acesse a pasta do projeto
-cd automation-web-cypress
+cd automation-web-cypress-pageObject
 
 # Instale as dependências
 npm install
@@ -111,5 +121,6 @@ cy.viewport('iphone-x')
 ## 👩‍💻 Autora
 
 Feito com 💚 por **Júlia Karolina Lira da Silva**
+Analista de QA (CTFL-ISTQB)
 
-[LinkedIn](https://www.linkedin.com/) | [GitHub](https://github.com/)
+[LinkedIn](https://www.linkedin.com/in/j%C3%BAlia-karolina-lira-da-silva-1560101a7/) | [GitHub](https://github.com/JuliaKLS)
