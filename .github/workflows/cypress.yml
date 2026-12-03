@@ -1,0 +1,37 @@
+name: Testes Cypress Agendados
+
+on:
+  schedule:
+    # Roda todos os dias às 08:00 da manhã no Brasil (11:00 UTC)
+    - cron: "0 11 * * *"
+  # Botão para rodar manualmente pela aba Actions do GitHub
+  workflow_dispatch:
+
+jobs:
+  rodar-cypress:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Instalar dependências e executar testes Cypress
+        uses: cypress-io/github-action@v6
+        with:
+          browser: chrome
+          headless: true
+
+      - name: Salvar screenshots e vídeos se algum teste falhar
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-cypress
+          path: |
+            cypress/screenshots
+            cypress/videos
+          if-no-files-found: ignore
