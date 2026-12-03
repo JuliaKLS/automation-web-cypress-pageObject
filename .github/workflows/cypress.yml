@@ -24,7 +24,7 @@ jobs:
         run: npm ci
 
       - name: Executar testes Cypress
-        run: npx cypress run --browser chrome
+        run: npx cypress run 
 
       - name: Salvar screenshots e vídeos se algum teste falhar
         if: failure()
